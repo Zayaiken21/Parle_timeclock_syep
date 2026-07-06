@@ -1,0 +1,7 @@
+{
+  "organization_name": "Parlé NY",
+  "timezone": "America/New_York",
+  "required_break_after_hours": 5,
+  "required_break_minutes": 30,
+  "extended_break_threshold_minutes": 15
+}
